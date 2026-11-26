@@ -1,1 +1,2 @@
 Версия из branch-a
+Версия из branch-b
